@@ -24,4 +24,5 @@ El script crea la base `vuelos_3fn` y sus tablas relacionadas respetando claves 
 - Modificar y eliminar datos de manera controlada.
 
 
-<img width="2048" height="6146" alt="carbon" src="https://github.com/user-attachments/assets/a30e8efe-b3fc-440e-b383-54214d683c8a" />
+<img width="414" height="77" alt="image" src="https://github.com/user-attachments/assets/9956783c-b816-4c5b-acea-6685f3b45aa4" />
+
